@@ -1,0 +1,1 @@
+- [Guide to Encoding Categorical Values in Python](http://pbpython.com/categorical-encoding.html)
