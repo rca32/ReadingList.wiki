@@ -7,3 +7,6 @@
 
 # DeepLearning
 - [Practical PyTorch](https://github.com/spro/practical-pytorch)
+
+#Python 
+[ImportError: No module named bz2](http://zetawiki.com/wiki/ImportError:_No_module_named_bz2)
